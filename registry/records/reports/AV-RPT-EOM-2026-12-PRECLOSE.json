@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0",
+  "id": "AV-RPT-EOM-2026-12-PRECLOSE",
+  "reportId": "AV-RPT-EOM-2026-12-PRECLOSE",
+  "contentClass": "report",
+  "reportClass": "eom",
+  "title": "2026 — Building the Foundation",
+  "summary": "December and annual executive reporting through December 23; written ByteCast and amendments.",
+  "status": "review",
+  "owner": "AeroVista LLC",
+  "audience": [
+    "internal",
+    "shareholder",
+    "stakeholder"
+  ],
+  "formats": [
+    "interactive-html"
+  ],
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-23"
+  },
+  "issuedAt": "2026-12-23",
+  "canonicalUrl": "https://thesignal.aerovista.us/newsletters/editions/eom/2026-12-23-year-end/",
+  "canonicalPath": "newsletters/editions/eom/2026-12-23-year-end/index.html",
+  "tags": [
+    "december-2026",
+    "eom",
+    "preclose",
+    "annual-report"
+  ],
+  "package": {
+    "mode": "directory",
+    "root": "newsletters/editions/eom/2026-12-23-year-end",
+    "strict": true,
+    "portable": true
+  },
+  "supersedes": null,
+  "files": [
+    {
+      "id": "2026-eoy-html",
+      "role": "other",
+      "relationship": "owned",
+      "path": "newsletters/editions/eom/2026-12-23-year-end/2026-EOY.html",
+      "name": "2026-EOY.html",
+      "fileType": "html",
+      "mediaType": "text/html",
+      "sizeBytes": 4642,
+      "integrity": {
+        "gitBlobSha1": "ca97c7b8cb54ed912d45a845c72e29d1fcf15046",
+        "sha256": "161b68ca523616016d3642b2e94efc4caff4fa9af1787c92d5dedca477b5bcc4"
+      }
+    },
+    {
+      "id": "amendments-html",
+      "role": "other",
+      "relationship": "owned",
+      "path": "newsletters/editions/eom/2026-12-23-year-end/Amendments.html",
+      "name": "Amendments.html",
+      "fileType": "html",
+      "mediaType": "text/html",
+      "sizeBytes": 2676,
+      "integrity": {
+        "gitBlobSha1": "b0266ac83f11744786cb230a7e39203a146d3ddc",
+        "sha256": "f1a4fac1826d8944829f5bac45d0510510531f3b7f6d7f3250affb8cb6fb0a15"
+      }
+    },
+    {
+      "id": "december-eom-html",
+      "role": "other",
+      "relationship": "owned",
+      "path": "newsletters/editions/eom/2026-12-23-year-end/December-EOM.html",
+      "name": "December-EOM.html",
+      "fileType": "html",
+      "mediaType": "text/html",
+      "sizeBytes": 4047,
+      "integrity": {
+        "gitBlobSha1": "28703609407eb4fe829bc6fe2f2fa73149073ef8",
+        "sha256": "d7e01fb331cba02ba01dd8a060451f8c862cca95402bcf7f362756df68363068"
+      }
+    },
+    {
+      "id": "reporting-template-html",
+      "role": "other",
+      "relationship": "owned",
+      "path": "newsletters/editions/eom/2026-12-23-year-end/Reporting-Template.html",
+      "name": "Reporting-Template.html",
+      "fileType": "html",
+      "mediaType": "text/html",
+      "sizeBytes": 2793,
+      "integrity": {
+        "gitBlobSha1": "f29635621ea58af1550ff9d44399342bb2674049",
+        "sha256": "e11024a30a5ffb55c3c1dc93a5bc06a95574580f0fee9800e85eea1a4df2cc33"
+      }
+    },
+    {
+      "id": "bytecast-html",
+      "role": "transcript",
+      "relationship": "owned",
+      "path": "newsletters/editions/eom/2026-12-23-year-end/bytecast.html",
+      "name": "bytecast.html",
+      "fileType": "html",
+      "mediaType": "text/html",
+      "sizeBytes": 2440,
+      "integrity": {
+        "gitBlobSha1": "9774974d0a094fd9ba44ef2e4f132c9fb90e69ef",
+        "sha256": "d82c9041564ee18907af50d581713ed346ec868d875fa10f82a1c84156e742a4"
+      }
+    },
+    {
+      "id": "index-html",
+      "role": "primary",
+      "relationship": "owned",
+      "path": "newsletters/editions/eom/2026-12-23-year-end/index.html",
+      "name": "index.html",
+      "fileType": "html",
+      "mediaType": "text/html",
+      "sizeBytes": 2911,
+      "integrity": {
+        "gitBlobSha1": "520203760d15bedab27c12d7cfa7fd4e67d3ab89",
+        "sha256": "4590b82ecad4a8d00e2fabc6943c69c65e118c3d01a960ad14ac0680b8b2fb64"
+      }
+    }
+  ],
+  "references": []
+}

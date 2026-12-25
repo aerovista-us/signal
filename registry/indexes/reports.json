@@ -1,8 +1,33 @@
 {
   "schemaVersion": "2.0",
   "contentClass": "report",
-  "count": 18,
+  "count": 19,
   "records": [
+    {
+      "id": "AV-RPT-EOM-2026-12-PRECLOSE",
+      "reportId": "AV-RPT-EOM-2026-12-PRECLOSE",
+      "recordPath": "registry/records/reports/AV-RPT-EOM-2026-12-PRECLOSE.json",
+      "contentClass": "report",
+      "reportClass": "eom",
+      "title": "2026 — Building the Foundation",
+      "status": "review",
+      "issuedAt": "2026-12-23",
+      "period": {
+        "start": "2026-12-01",
+        "end": "2026-12-23"
+      },
+      "canonicalPath": "newsletters/editions/eom/2026-12-23-year-end/index.html",
+      "canonicalUrl": "https://thesignal.aerovista.us/newsletters/editions/eom/2026-12-23-year-end/",
+      "formats": [
+        "interactive-html"
+      ],
+      "audience": [
+        "internal",
+        "shareholder",
+        "stakeholder"
+      ],
+      "fileCount": 6
+    },
     {
       "id": "AV-RPT-EOM-2026-11-PRECLOSE",
       "reportId": "AV-RPT-EOM-2026-11-PRECLOSE",

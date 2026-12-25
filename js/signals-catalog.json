@@ -203,6 +203,30 @@
   ],
   "editions": [
     {
+      "id": "eom-2026-12-23-year-end",
+      "section": "eom",
+      "title": "2026 — Building the Foundation",
+      "badges": [
+        {
+          "type": "eom",
+          "label": "EOM"
+        },
+        {
+          "type": "bytecast",
+          "label": "ByteCast transcript"
+        }
+      ],
+      "dateEm": "Dec 23",
+      "dateYear": "2026",
+      "href": "/newsletters/editions/eom/2026-12-23-year-end/",
+      "types": [
+        "eom",
+        "bytecast"
+      ],
+      "tags": "december-2026 eom preclose annual-report",
+      "summary": "December and annual executive reports with written ByteCast; evidence through December 23."
+    },
+    {
       "id": "eom-2026-11-25-from-connected-to-useful",
       "section": "eom",
       "title": "From Connected to Useful — November Pre-close",
