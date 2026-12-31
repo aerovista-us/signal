@@ -1,8 +1,10 @@
 {
   "edition": "2026",
-  "version": "0.1",
+  "version": "0.4",
   "cutoff": "2026-12-30",
   "status": "working-draft",
   "entry": "index.html",
-  "publication": "pending"
+  "publication": "pending-review",
+  "coverage": "43 overlapping workstreams, eight divisions, seven chapters, timeline, six product reference showcases and collaborator orientation",
+  "editorial_revision": "2026-12-31"
 }
