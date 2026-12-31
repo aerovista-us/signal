@@ -1,8 +1,9 @@
 {
   "edition": "2026",
-  "version": "0.1",
+  "version": "0.2",
   "cutoff": "2026-12-30",
   "status": "working-draft",
   "entry": "index.html",
-  "publication": "pending"
+  "publication": "pending-review",
+  "coverage": "Expanded handoff summaries; not exhaustive"
 }
